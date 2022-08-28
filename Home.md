@@ -7,4 +7,4 @@
 3. Install the .sef file via the left hand side menu of the core, and clicking the bridge button, then clicking "Install an Extension".
 
 ### Usage
-Visit the [docs](https://github.com/Landiie/SAMMI-Folder-Reader/wiki/docs-commands/_edit#commands) for usage!
+Visit the [docs](https://github.com/Landiie/SAMMI-Folder-Reader/wiki/docs-commands#commands) for usage!
