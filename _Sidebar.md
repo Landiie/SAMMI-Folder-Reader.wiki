@@ -8,9 +8,6 @@
 ### Updating
   * [Updating Procedure](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/Updating)
 
-### Help Desk
-  * Support
-
 ## **Docs**
 ### **Commands**
 * [Folder Reader: Read](https://github.com/Landiie/SAMMI-Folder-Reader/wiki/Documentation#file-reader-read)
