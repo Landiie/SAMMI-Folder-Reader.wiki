@@ -1,1 +1,4 @@
-Welcome to the SAMMI-Folder-Reader wiki!
+# Getting Started
+
+## Installation
+1. 
